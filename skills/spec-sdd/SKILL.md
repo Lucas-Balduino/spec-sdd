@@ -18,7 +18,7 @@ Não usar para: gerar `ROADMAP.md`; executar tarefa de um ROADMAP; Spec-Kit / sp
 1. **Ler o que já existe, não inventar brief.** README, `AGENTS.md`, `docs/context/`, código e notas reais. Se o autor trouxe fatos na conversa, usar; o que não estiver confirmado fica `pendente` ou vira fork.
 2. **Tipo de projeto** — caderno/notas vs produto/software vs híbrido. Se não estiver óbvio: entrevistar. **Parar** em forks — não escolher default. Catálogo de arquivos: [formato.md](references/formato.md).
 3. **Restrições** — seguir [restricoes.md](references/restricoes.md). Não relaxar.
-4. **Escrever ou atualizar** `docs/context/00`–`06` (só os que o catálogo pedir) e `AGENTS.md` na raiz, a partir dos esqueletos em `assets/`. Preencher com a spec do **alvo**; não deixar placeholder; não copiar domínio de exemplo. Densidade: [exemplo.md](references/exemplo.md).
+4. **Escrever ou atualizar** `docs/context/00`–`06` (só os que o catálogo pedir) e `AGENTS.md` na raiz, a partir dos esqueletos em [assets/](assets/00-project-brief.md). Preencher com a spec do **alvo**; não deixar placeholder; não copiar domínio de exemplo. Densidade: [exemplo.md](references/exemplo.md).
 5. **Não gerar** `ROADMAP.md` nesta conversa. Não scaffoldar site, não criar pastas vazias de conteúdo, não marcar revisão humana como verdadeira.
 6. Se a spec já existir: atualizar alinhado ao que o autor pediu; não substituir por template genérico da internet.
 
@@ -42,3 +42,4 @@ Ler sob demanda; não carregar tudo de uma vez.
 - [restricoes.md](references/restricoes.md) — restrições ao escrever a spec
 - [formato.md](references/formato.md) — catálogo 00–06, seções, AGENTS.md
 - [exemplo.md](references/exemplo.md) — um `00` no formato (domínio fictício)
+- [00-project-brief.md](assets/00-project-brief.md) — esqueletos `00`–`06` e `AGENTS.md` (mesmo diretório `assets/`)
