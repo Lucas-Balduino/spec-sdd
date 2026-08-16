@@ -22,7 +22,7 @@ Lista executável, não ensaio de fases. Alinhar ao `roadmap-sdd`:
 - Topo: prompts mestre (agente / autor / continuação), fechar tarefa, decisão do autor, regras permanentes.
 - Progresso com checkboxes e tabela de decisões `(pendente)`.
 - Fases com objetivo, pronto quando, depende de.
-- Cada tarefa: tipo, bloqueio, docs, arquivos permitidos, fazer, fora de escopo, aceite, como testar, commit de uma linha.
+- Cada tarefa: tipo, bloqueio, docs, arquivos permitidos, fazer, fora de escopo, aceite, como testar, commit sugerido em Conventional Commits (`type(id): descrição`).
 - **PARAR — decisão do autor** nos forks ainda abertos.
 - Seção **Fora do roadmap atual** para o horizonte.
 

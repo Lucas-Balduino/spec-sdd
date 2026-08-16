@@ -74,7 +74,7 @@ Voz; como entra uma nota; o que o agente não marca; templates de densidade se h
 Obrigatório:
 
 - Restrições do **este** projeto (solo, agora vs horizonte, o que é fase, o que é nota lateral). Pesam mais que a ordem óbvia de construir produto.
-- Formato esperado do `ROADMAP.md` (prompts mestre, uma tarefa, aceite testável, um commit, PARAR em fork) — alinhado ao `roadmap-sdd`, adaptado ao alvo.
+- Formato esperado do `ROADMAP.md` (prompts mestre, uma tarefa, aceite testável, um commit em Conventional Commits, PARAR em fork) — alinhado ao `roadmap-sdd`, adaptado ao alvo.
 - O que o roadmap **não** deve fazer.
 
 Se o `roadmap-sdd` estiver no fluxo do autor, dizer isso aqui em uma linha. Não colar um ROADMAP inteiro.
